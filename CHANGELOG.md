@@ -6,10 +6,12 @@ New entries go under `## [Unreleased]`. Before a release is tagged, rename that 
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-10
+
 ### Changed
 - **Darcula**: tuned the interface palette, stronger neutral dividers and softer accents; the terminal now uses a matching Darcula ANSI palette instead of the default MyXterm Night colours.
 - **Quit confirmation**: the close dialog can remember “Don't show this message again”. The same preference is available in Settings → Workspaces; when disabled, quitting closes sessions and stops background work without a prompt.
-- **Environments**: settings now manage PROD, STG, STAND and TEST colours plus custom labels; environment colours accept a user-entered `#RRGGBB`. Session editor choices wrap onto a full-width row below Session name.
+- **Environments**: settings now manage PROD, STG, STAND and TEST colours plus custom labels; choose colours with the live picker or enter `#RRGGBB`. Settings now scroll correctly, and the session editor's environment choice has its own full-width row below Session name.
 
 ## [0.4.0] - 2026-12-10
 
